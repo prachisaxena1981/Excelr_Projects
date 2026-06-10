@@ -1,0 +1,104 @@
+Quick Recommendations,
+
+1. Sub Heading, mention as "Data Analyst | Business Analyst", dont mention "Data Analyst Intern" or "Data Enthusiast" or others.
+
+2. Profile Summary
+- Should always be in bullet points.
+	1. Experience eg, 4+ Years in IT/6+ months of experience working into data space.
+	2. Certified as Data Analyst (ExcelR - July'23, IBM - Dec'23, etc).
+	3. Awards - Recognised as Employee of the Month (Infosys - Jan'24).
+	4. Achievement - Runner up in Hackathon (May'24), Partipated in <National level event> (Jan'24).
+	5. Hackerrank (4 star) | Leetcode (3 star).
+	6. One liner about Yourself - Avid Reader, Equity Trader, Mentor, etc. (Optional)
+
+3. Add a professional photo (Optional).
+
+4. Contact Section
+	Mobile Number
+	Email Id
+	Location
+	Hyperlink to your LinkedIn Profile - www.linkedin.com/in/name-data-analyst - 
+	Github Link.
+
+5. Work Experience 
+		Scenario 1 - Fresher
+		Scenario 2 - MIS Analyst/Data Associate/Data Entry/Technical Support Executive/Customer Support etc
+		Scenario 3 - IT experience but not into data eg, Preparing weekly/monthly reports, analysing the data, preparing excel reports, working with numbers etc.
+		Scenario 4 - Neither IT Nor Analytics, but non-tech exp eg Mech, Civil, Teaching, preparing for gov exams, career break etc.
+	- Role 
+		- MIS Anlayst - Data
+		- Customer Support - Data
+	- Include Duration
+	- 3 to 4 bullet points
+	- For ongoing projects, mention as "Start Date - Present"
+	- Always add the latest exp on the top followed by the previous experience.
+	
+6. Projects
+- Add at least 2 to 3 projects (Not only Excelr project, try to complete 1 or 2 personal projects), 
+- Each project comprises minimum 3 to 4 bullet points mentioning your responsibility.
+
+
+7. Education
+	- Dont include Table i.e, Degree, Diploma, 12th, 10th. 
+	- Inclue Post Graduation (if applicable), otherwise add only graduation details.
+	- Unless you are from Tier 1 colleges, Mention,
+		Degree
+		Specialisation
+		Duration
+		Place (Optional)	
+
+8. Skills,
+	- Mention the important skills only, Advanced Excel, SQL, Python, Power BI, Tableau, Data Analysis etc.
+	- Add them in the form of bullet points, one below the other, not in paragraph.
+	- Mention only the skills, do not give details or dont add any rating.
+
+9. Certifications
+	- In form of bullet points.
+	- Certificate Name - Institute - Duration eg Data Analyst - ExcelR (Jan’24)
+
+10. Interest & Hobbies (Optional)
+	- Add only if something interesting.
+
+11. Remove the "Personal details" & "Declaration" section. 
+
+12. Fit the resume in 1 page or maximum 1.5 pages.
+
+13. Keep the order as Name > Headline > Contact > Profile Summary > Skills > Work Experience > Projects >  Education > Certifications > others (if any).
+
+14. Use the simple & good looking resume templates for your resume.
+
+15. Always save & share your CV as, "YourName_Data_Analyst_CV.pdf".
+
+
+--- Resume Building Portals ---
+canva.com
+enhancv.com
+novoresume.com
+Shared by Mock Interview Team
+etc
+
+--- Projects --- 
+Kaggle.com
+Search on Google "End to End Data Analytics Projects"
+
+
+--- Job Portals --- 
+Naukri - Add all Skills in Skills section, Keep monitoring your "Profile Performance" section & keywords section, keep Notice Period as "15 days or less".
+Linkedin - Goto "Job" Tab, select for Open For Job & add Data Analyst as desired roles. Add your Bio as "Data Analyst @ Ai Variant | Certified Data Analyst | SQL | Python | Power BI"
+iimjobs -
+Instahyre - 
+
+--- Job Roles To Apply ---
+Dont wait for perfect match
+Read JD throughly
+Roles:
+Data Analyst
+Buisiness Analyst
+Marketing Analyst
+BI Analyst
+Business Intelligence Engineer
+MIS Analyst
+Finance Analyst
+HR Analyst
+etc
+
